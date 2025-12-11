@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="text_primary">@color/black</color>
+
+    <color name="text_secondary">#A9A9A9</color>
+
+    <color name="background_main">@color/white</color>
+
+
+    <color name="purple_primary">#673AB7</color>
+    <color name="purple_light">#D1C4E9</color>
+
+    <color name="colorPrimary">@color/purple_primary</color>
+
+    <color name="fab_primary">#6200EE</color>
+
+    <color name="gray_light">#EEEEEE</color>
+    <color name="gray_border">#D3D3D3</color>
+    <color name="gray_dark">#A9A9A9</color>
+
+    <color name="red_delete">#FF0000</color>
+    <color name="red_indicator">#F44336</color>
+
+    <color name="blue_deadline">#00BCD4</color>
+    <color name="blue_deadline_text">#FFFFFF</color>
+    <color name="deadline_chip_bg">#E8EAF6</color>
+
+    <color name="blue_text">#303F9F</color>
+
+</resources>
